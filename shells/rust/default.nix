@@ -41,6 +41,14 @@
         description = "The Rust package manager.";
       }
       {
+        name = "cargo-expand";
+        description = "A cargo subcommand to show result of macro expansion.";
+      }
+      {
+        name = "cargo-watch";
+        description = "Watches over your Cargo project's source.";
+      }
+      {
         name = "Clippy";
         description = "A bunch of lints to catch common mistakes and improve your Rust code.";
       }
@@ -76,6 +84,8 @@ in
     packages = with pkgs;
       [
         cargo
+        cargo-expand
+        cargo-watch
         clippy
         git
         rust-analyzer
